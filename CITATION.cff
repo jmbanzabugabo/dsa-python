@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "dsa-python: learn data structures by building and running them"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+authors:
+  - family-names: Mbanzabugabo
+    given-names: Jean Baptiste
+    affiliation: Florida State University
+    email: jm22cf@fsu.edu
+    # orcid: "https://orcid.org/my-orcid?orcid=0000-0001-9996-4480"    
+repository-code: "https://github.com/jmbanzabugabo/dsa-python"
+url: "https://my.bshub.us/dsa-python"
+keywords:
+  - data structures
+  - algorithms
+  - Python
+  - computing education
+  - Data Structures and Algorithms
+  - Data Structures and Algorithms using
+  - open educational resources
+references:
+  - type: book
+    title: "Data Structures and Algorithms with Python: A Learning-by-Doing Approach"
+    edition: "2nd"
+    authors:
+      - family-names: Mbanzabugabo
+        given-names: Jean Baptiste
+    year: 2027
